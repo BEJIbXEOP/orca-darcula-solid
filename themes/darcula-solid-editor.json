@@ -1,0 +1,443 @@
+{
+  "base": "dark",
+  "tokens": {
+    "--background": "#1c1c1c",
+    "--editor-surface": "#1c1c1c",
+    "--foreground": "#cfd2d5",
+    "--card": "#2b2b2d",
+    "--card-foreground": "#cfd2d5",
+    "--popover": "#252526",
+    "--popover-foreground": "#cfd2d5",
+    "--primary": "#2856ac",
+    "--primary-foreground": "#ececec",
+    "--secondary": "#323335",
+    "--secondary-foreground": "#cfd2d5",
+    "--muted": "#2b2b2d",
+    "--muted-foreground": "#737373",
+    "--accent": "#323335",
+    "--accent-foreground": "#cfd2d5",
+    "--border": "#3d3e40",
+    "--input": "#3d3e40",
+    "--ring": "#f7f7f7",
+    "--sidebar": "#252526",
+    "--sidebar-foreground": "#cfd2d5",
+    "--sidebar-accent": "#313234",
+    "--sidebar-accent-foreground": "#cfd2d5",
+    "--sidebar-border": "#3d3e40",
+    "--sidebar-ring": "#2f65ca",
+    "--worktree-sidebar": "#252526",
+    "--worktree-sidebar-foreground": "#cfd2d5",
+    "--worktree-sidebar-accent": "#313234",
+    "--worktree-sidebar-accent-foreground": "#cfd2d5",
+    "--worktree-sidebar-border": "#3d3e40",
+    "--worktree-sidebar-ring": "#2f65ca",
+    "--worktree-sidebar-active": "#313234",
+    "--worktree-sidebar-active-border": "#2f65ca",
+    "--tab-bar": "#252526",
+    "--tab-active": "#313234",
+    "--tab-active-foreground": "#cfd2d5",
+    "--tab-active-indicator": "#2f65ca",
+    "--tab-inactive": "#252526",
+    "--tab-inactive-foreground": "#8a8a8a",
+    "--split-divider": "#3d3e40",
+    "--split-divider-hover": "#2f65ca",
+    "--chat-user-message": "#252526",
+    "--text-link": "#589df6"
+  },
+  "tokenColors": [
+    {
+      "name": "Comments",
+      "scope": [
+        "comment",
+        "punctuation.definition.comment"
+      ],
+      "settings": {
+        "foreground": "#8a8a8a"
+      }
+    },
+    {
+      "name": "Variables",
+      "scope": [
+        "variable",
+        "support.variable"
+      ],
+      "settings": {
+        "foreground": "#cfd2d5"
+      }
+    },
+    {
+      "name": "Constants",
+      "scope": [
+        "constant",
+        "support.constant",
+        "variable.other.constant"
+      ],
+      "settings": {
+        "foreground": "#a782bb"
+      }
+    },
+    {
+      "name": "Numbers",
+      "scope": [
+        "constant.numeric"
+      ],
+      "settings": {
+        "foreground": "#6897bb"
+      }
+    },
+    {
+      "name": "Keywords",
+      "scope": [
+        "keyword",
+        "storage.type",
+        "storage.modifier",
+        "variable.language",
+        "storage"
+      ],
+      "settings": {
+        "foreground": "#cc7832",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Operators",
+      "scope": [
+        "keyword.operator"
+      ],
+      "settings": {
+        "foreground": "#cfd2d5"
+      }
+    },
+    {
+      "name": "Strings",
+      "scope": [
+        "string",
+        "punctuation.definition.string",
+        "markup.inline.raw",
+        "markup.raw"
+      ],
+      "settings": {
+        "foreground": "#8ea765"
+      }
+    },
+    {
+      "name": "Escapes and regular expressions",
+      "scope": [
+        "constant.character.escape",
+        "string.regexp"
+      ],
+      "settings": {
+        "foreground": "#cc7832"
+      }
+    },
+    {
+      "name": "Functions",
+      "scope": [
+        "entity.name.function",
+        "support.function"
+      ],
+      "settings": {
+        "foreground": "#ffc66d"
+      }
+    },
+    {
+      "name": "Types",
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "entity.name.namespace",
+        "entity.other.inherited-class",
+        "support.type",
+        "support.class"
+      ],
+      "settings": {
+        "foreground": "#cfd2d5"
+      }
+    },
+    {
+      "name": "Punctuation",
+      "scope": [
+        "punctuation",
+        "meta.brace"
+      ],
+      "settings": {
+        "foreground": "#cfd2d5"
+      }
+    },
+    {
+      "name": "Tags",
+      "scope": [
+        "entity.name.tag"
+      ],
+      "settings": {
+        "foreground": "#e8bf6a"
+      }
+    },
+    {
+      "name": "Attributes and keys",
+      "scope": [
+        "entity.other.attribute-name",
+        "support.type.property-name"
+      ],
+      "settings": {
+        "foreground": "#a782bb"
+      }
+    },
+    {
+      "name": "Decorators",
+      "scope": [
+        "meta.decorator",
+        "entity.name.function.decorator"
+      ],
+      "settings": {
+        "foreground": "#bbb529"
+      }
+    },
+    {
+      "name": "Headings",
+      "scope": [
+        "markup.heading",
+        "entity.name.section"
+      ],
+      "settings": {
+        "foreground": "#ffc66d",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Bold",
+      "scope": [
+        "markup.bold"
+      ],
+      "settings": {
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Italic",
+      "scope": [
+        "markup.italic"
+      ],
+      "settings": {
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Links",
+      "scope": [
+        "markup.underline.link",
+        "string.other.link"
+      ],
+      "settings": {
+        "foreground": "#589df6",
+        "fontStyle": "underline"
+      }
+    },
+    {
+      "name": "Quotes",
+      "scope": [
+        "markup.quote"
+      ],
+      "settings": {
+        "foreground": "#8a8a8a",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Invalid",
+      "scope": [
+        "invalid"
+      ],
+      "settings": {
+        "foreground": "#ff5b56"
+      }
+    },
+    {
+      "name": "Primitive types and language constants",
+      "scope": [
+        "support.type.primitive",
+        "storage.type.primitive",
+        "constant.language"
+      ],
+      "settings": {
+        "foreground": "#cc7832",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Properties",
+      "scope": [
+        "variable.other.property",
+        "variable.object.property",
+        "variable.other.member",
+        "variable.parameter"
+      ],
+      "settings": {
+        "foreground": "#a782bb"
+      }
+    },
+    {
+      "name": "Documentation comments",
+      "scope": [
+        "comment.block.documentation"
+      ],
+      "settings": {
+        "foreground": "#8a8a8a",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Vue script tags",
+      "scope": [
+        "entity.name.tag.script",
+        "entity.name.tag.style"
+      ],
+      "settings": {
+        "foreground": "#4aa5a6"
+      }
+    },
+    {
+      "name": "PHP variables including Monaco tokens",
+      "scope": [
+        "variable.php",
+        "variable.predefined.php",
+        "variable.other.php",
+        "variable.parameter.php",
+        "variable.language.php",
+        "punctuation.definition.variable.php"
+      ],
+      "settings": {
+        "foreground": "#a782bb",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "PHP declarations and calls",
+      "scope": [
+        "entity.name.function.php",
+        "support.function.php",
+        "support.function.construct.php"
+      ],
+      "settings": {
+        "foreground": "#ffc66d"
+      }
+    },
+    {
+      "name": "PHP static calls",
+      "scope": [
+        "entity.name.function.static.php",
+        "support.function.static.php"
+      ],
+      "settings": {
+        "foreground": "#ffc66d",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "PHP primitive types",
+      "scope": [
+        "keyword.other.type.php",
+        "storage.type.php"
+      ],
+      "settings": {
+        "foreground": "#cc7832"
+      }
+    },
+    {
+      "name": "PHP identifiers",
+      "scope": [
+        "identifier.php",
+        "entity.name.type.php",
+        "support.class.php"
+      ],
+      "settings": {
+        "foreground": "#cfd2d5"
+      }
+    },
+    {
+      "name": "TypeScript and Vue functions and calls",
+      "scope": [
+        "entity.name.function.ts",
+        "entity.name.function.js",
+        "entity.name.function.vue",
+        "support.function.ts",
+        "support.function.js",
+        "variable.function",
+        "variable.function.ts",
+        "variable.function.js",
+        "meta.function-call.ts",
+        "meta.function-call.js"
+      ],
+      "settings": {
+        "foreground": "#ffc66d",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "TypeScript default library helpers",
+      "scope": [
+        "support.function.builtin",
+        "support.function.vue",
+        "support.function.composition-api",
+        "entity.name.function.composition-api"
+      ],
+      "settings": {
+        "foreground": "#a782bb",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "TypeScript properties",
+      "scope": [
+        "variable.other.property.ts",
+        "variable.other.property.js",
+        "variable.object.property.ts",
+        "variable.object.property.js",
+        "variable.other.object.property.ts",
+        "variable.other.object.property.js",
+        "support.variable.property.ts",
+        "support.variable.property.js"
+      ],
+      "settings": {
+        "foreground": "#a782bb"
+      }
+    },
+    {
+      "name": "TypeScript constants remain readable",
+      "scope": [
+        "variable.other.constant.ts",
+        "variable.other.constant.js"
+      ],
+      "settings": {
+        "foreground": "#cfd2d5",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Vue TypeScript functions purple",
+      "scope": [
+        "entity.name.function.ts",
+        "entity.name.function.js",
+        "entity.name.function.vue",
+        "support.function.ts",
+        "support.function.js",
+        "variable.function.ts",
+        "variable.function.js",
+        "meta.function-call.ts",
+        "meta.function-call.js"
+      ],
+      "settings": {
+        "foreground": "#a782bb",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": [
+        "support.variable"
+      ],
+      "settings": {
+        "foreground": "#a782bb"
+      }
+    }
+  ]
+}

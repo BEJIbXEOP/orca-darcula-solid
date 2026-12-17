@@ -1,0 +1,52 @@
+{
+  "manifestVersion": 2,
+  "id": "darcula-solid-theme",
+  "publisher": "bejibxeop",
+  "name": "Darcula Solid for Orca",
+  "version": "1.0.8",
+  "execution": "data",
+  "description": "Dark workspace and editor colors with matching terminal palettes. Adapted from Darcula Solid by Vecheslav Druzhbin.",
+  "engines": {
+    "orca": ">=1.4.245"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "darcula-solid",
+        "title": "Darcula Solid",
+        "path": "themes/darcula-solid.json"
+      },
+      {
+        "id": "darcula-solid-editor",
+        "title": "Darcula Solid Editor",
+        "path": "themes/darcula-solid-editor.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "darcula-solid",
+        "title": "System Mint (Darcula terminal)",
+        "path": "terminal/darcula-solid.json"
+      },
+      {
+        "id": "system-mint",
+        "title": "System Mint / GNOME Terminal",
+        "path": "terminal/system-mint.json"
+      }
+    ]
+  },
+  "capabilities": [],
+  "license": "MIT",
+  "homepage": "https://github.com/BEJIbXEOP/orca-darcula-solid",
+  "icon": "images/icon.png",
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "Darcula Solid · Theme for editor and terminal"
+  },
+  "screenshots": [
+    {
+      "path": "images/palette.png",
+      "alt": "Darcula Solid editor colors and the System Mint terminal palette"
+    }
+  ]
+}
